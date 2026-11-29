@@ -1,5 +1,5 @@
 # Masterofgamzzz-s-Elite-Mod-Manager-W.I.P.-proof-of-concept-
-Mod manager for Elite: Dangerous (NO RELEASE YET)
+Mod manager for Elite: Dangerous (NO RELEASE YET). Think KSPs CKAN, but for Elite
 
 **[Disclaimer : Most or all of the code is/might/will be written by AI, but the concept is 100% human. There's no vibeslop to be found here]**
 
