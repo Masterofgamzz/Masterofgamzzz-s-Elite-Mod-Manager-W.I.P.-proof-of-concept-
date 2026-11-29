@@ -1,0 +1,12 @@
+{
+  "id": "stable-mod-id",
+  "name": "Mod display name",
+  "repository": "https://github.com/owner/repository",
+  "targetDirectory": ".",
+  "assetName": "release-package.zip",
+  "loadOrder": 100,
+  "loadBefore": [],
+  "loadAfter": [],
+  "conflictsWith": [],
+  "compatibilityNotes": "Developer-approved load or proxy-chain instructions go here."
+}
